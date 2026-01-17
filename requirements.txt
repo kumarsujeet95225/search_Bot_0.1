@@ -1,0 +1,33 @@
+# Core dependencies for search_bot voice assistant
+pyttsx3==2.90
+speechrecognition==3.10.0
+pywhatkit==5.4
+pyautogui==0.9.54
+requests==2.31.0
+beautifulsoup4==4.12.2
+psutil==5.9.5
+
+# NLP and Machine Learning
+spacy==3.7.2
+scikit-learn==1.3.0
+numpy==1.24.3
+joblib==1.3.2
+fuzzywuzzy==0.18.0
+textblob==0.17.1
+
+# Audio processing
+sounddevice==0.4.6
+librosa==0.10.1
+scipy==1.11.1
+
+# Security and encryption
+cryptography==41.0.4
+
+# APIs and external services
+wolframalpha==5.0.0
+openai==0.28.0
+newsapi-python==0.2.6
+pyowm==3.3.0
+
+# Additional utilities
+pygame==2.5.2

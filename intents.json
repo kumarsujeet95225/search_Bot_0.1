@@ -1,0 +1,86 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good evening"],
+      "responses": ["Hello!", "Hi there!", "How can I help you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye", "exit", "stop"],
+      "responses": ["Goodbye!", "See you later!", "Assistant stopped."]
+    },
+    {
+      "tag": "get_time",
+      "patterns": ["what time is it", "tell me the time", "current time", "abhi kitna baje hai"],
+      "responses": ["It’s {time}", "Right now it’s {time}"]
+    },
+    {
+      "tag": "get_weather",
+      "patterns": ["what's the weather", "aaj mausam kaisa hai", "weather outside", "how is the weather today"],
+      "responses": ["It’s {weather}", "Current temperature is {weather}"]
+    },
+    {
+      "tag": "search",
+      "patterns": ["search for {query}", "google {query}", "find {query}", "search {query}"],
+      "responses": ["Searching for {query} on Google...", "Here are the results for {query}"]
+    },
+    {
+      "tag": "open_website",
+      "patterns": ["open google", "open youtube", "open facebook", "open twitter", "open instagram"],
+      "responses": ["Opening {website}...", "Here is {website}"]
+    },
+    {
+      "tag": "play_music",
+      "patterns": ["play music", "play song", "music chalao", "gana chalu karo"],
+      "responses": ["Playing music...", "Here is your music playlist"]
+    },
+    {
+      "tag": "set_reminder",
+      "patterns": ["set a reminder for {time}", "remind me to {task}", "reminder for {task} at {time}"],
+      "responses": ["Reminder set for {task} at {time}", "{task} will be reminded at {time}"]
+    },
+    {
+      "tag": "tell_joke",
+      "patterns": ["tell me a joke", "joke sunao", "make me laugh", "funny joke please"],
+      "responses": ["Why did the chicken cross the road? To get to the other side!", 
+                    "Why don't scientists trust atoms? Because they make up everything!"]
+    },
+   {
+     "tag": "stop",
+     "patterns": ["stop", "band ho ja", "exit", "quit", "close assistant"],
+     "responses": ["Voice assistant ko band kiya ja raha hai. Shubh ratri!"]
+    },
+
+    {
+      "tag": "open_app",
+      "patterns": [ "open vs code", "launch chrome" ],
+      "responses": ["App khola ja raha hai...", "Opening application..."]
+    },
+    {
+      "tag": "open_drive",
+      "patterns": [
+        "open c drive",
+        "open d drive",
+        "open e drive",
+        "start c drive",
+        "launch d drive"
+      ],
+      "responses": ["Drive khola ja raha hai."]
+    },
+    {
+      "tag": "close_drive",
+      "patterns": [
+        "close drive",
+        "restart explorer",
+        "band karo drive",
+        "stop drive",
+        "shutdown drive"
+      ],
+      "responses": ["Drive band kar diya gaya hai."]
+    }
+  ]
+}
+
+
+
